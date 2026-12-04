@@ -24,11 +24,11 @@ require (
 	golang.org/x/text v0.43.0
 	google.golang.org/protobuf v1.36.12
 	gopkg.in/evanphx/json-patch.v4 v4.13.0
-	k8s.io/api v0.0.0-20261118001616-3e7d5d193640
+	k8s.io/api v0.0.0-20261121003734-ebb493a65591
 	k8s.io/apiextensions-api v0.0.0-20261102173535-403aefe51b1b
 	k8s.io/apimachinery v0.0.0-20261113044458-398326f9ce6a
-	k8s.io/apiserver v0.0.0-20261118043714-20a58794dc98
-	k8s.io/client-go v0.0.0-20261118002137-71f6edbff835
+	k8s.io/apiserver v0.0.0-20261125170124-ceb571563337
+	k8s.io/client-go v0.0.0-20261204060308-f4fb76c425de
 	k8s.io/code-generator v0.0.0-20261109125723-99f5a1a522a4
 	k8s.io/component-base v0.0.0-20261113210150-fd8dd3143f25
 	k8s.io/klog/v2 v2.140.0
